@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Запись на приём — МедЦентр в Новосибирске</title>
+<meta name="description" content="Запись на приём к врачу в WhatsApp. Выбирайте удобное время — без звонков и очередей.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap topbar">
+    <div class="logo"><span class="mark">✦</span>Мед<span>Центр</span></div>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="doctors.html">Врачи</a></li>
+        <li><a href="branches.html">Филиалы</a></li>
+        <li><a href="reviews.html">Отзывы</a></li>
+        <li><a href="zapis.html" class="active">Запись</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="zapis.html">Записаться</a>
+  </div>
+</header>
+
+<section class="section" style="padding-top:56px">
+  <div class="wrap">
+    <div class="section-head reveal inline" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="kicker">Запись</span>
+      <h1 style="font-size:42px">Запись на приём</h1>
+      <p>Заполните форму — заявка придёт администратору в WhatsApp. Он подтвердит время.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="form-card">
+        <form onsubmit="event.preventDefault();window.open('https://wa.me/70000000000?text='+encodeURIComponent('Запись на приём\nИмя: '+document.getElementById('name').value+'\nВрач: '+document.getElementById('doc').value+'\nФилиал: '+document.getElementById('branch').value+'\nУдобное время: '+document.getElementById('time').value),'_blank');">
+          <label for="name">Ваше имя</label>
+          <input id="name" name="name" required placeholder="Иван">
+
+          <label for="doc">Направление / врач</label>
+          <select id="doc" name="doc">
+            <option>Терапевт</option>
+            <option>Невролог</option>
+            <option>Педиатр</option>
+            <option>Стоматолог</option>
+            <option>УЗИ</option>
+            <option>Массаж / физиотерапия</option>
+          </select>
+
+          <label for="branch">Филиал</label>
+          <select id="branch" name="branch">
+            <option>Филиал на Крылова</option>
+            <option>Филиал на Гоголя</option>
+          </select>
+
+          <label for="time">Удобное время</label>
+          <input id="time" name="time" placeholder="Например: вт, 10:00">
+
+          <button class="btn" type="submit">Отправить заявку в WhatsApp</button>
+        </form>
+        <div class="form-note">Заявка уходит в WhatsApp администратору (без оплат и регистраций). Он ответит и подтвердит время.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div><div class="logo">Мед<span>Центр</span></div><p>Приём по записи, два филиала в Новосибирске.</p></div>
+    <div><b>Разделы</b><ul><li><a href="index.html">Главная</a></li><li><a href="services.html">Услуги и цены</a></li><li><a href="doctors.html">Врачи</a></li><li><a href="reviews.html">Отзывы</a></li></ul></div>
+    <div><b>Контакты</b><p>Новосибирск, два филиала<br>Пн–Сб 8:00–20:00<br>Запись в WhatsApp</p></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
