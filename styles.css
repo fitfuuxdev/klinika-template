@@ -108,8 +108,8 @@ nav a.active::after{content:'';position:absolute;left:0;right:0;bottom:-6px;heig
 .doc{border:1px solid var(--line);border-radius:0px;padding:24px;background:#fff;box-shadow:var(--shadow-sm);transition:.3s}
 .doc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .doc .ava{width:64px;height:64px;border-radius:0;background:var(--emerald);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800;margin-bottom:14px}
-.doc-photo{margin-bottom:16px;min-height:220px}
-.doc-photo img{height:240px}
+.doc-photo{margin-bottom:16px;min-height:280px}
+.doc-photo img{height:280px;object-fit:cover;object-position:50% 12%}
 .doc .spec{color:var(--emerald);font-weight:700;display:block;margin:4px 0 8px;font-size:14px}
 .doc p{color:var(--muted);font-size:14px}
 
